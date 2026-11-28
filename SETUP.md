@@ -14,7 +14,7 @@ Reuse existing repositories in place when the owner points to them. Inspect stat
 
 ## Codex and T3
 
-The AgenticU runtime/CLI is not part of bootstrap setup. Do not install it or follow RUNTIME.md unless the person explicitly asks to work with that runtime. Repository capabilities use the agent's existing tools. Do not install Node globally or replace agent configuration to satisfy an unnecessary runtime prerequisite.
+The AgenticU runtime/CLI is not part of bootstrap setup. Do not install it or follow RUNTIME.md unless the person explicitly asks to work with that runtime. Repository capabilities use the agent's existing tools. Node is installed only for the `cf` CLI (see Cloudflare below), never for the runtime. Do not replace agent configuration to satisfy an unnecessary runtime prerequisite.
 
 The template `.codex/config.toml` sets only GPT-6.1-Sol, low reasoning and live web search. It is project-local and does not contain sign-in state. Codex may ignore project config until the person trusts the folder; do not silently change trust. A T3-selected model can override the file. Verify the current thread model through T3's configuration or CLI readback. Preserve sandbox, approvals, accounts, other MCP servers and existing user preferences.
 
@@ -23,6 +23,16 @@ Read effective defaults with `python3 tools/codex_settings.py --binary ABSOLUTE_
 Use `t3.json` for supported local-workspace defaults and project actions. The bootstrap does not prescribe a new environment-wide theme, notifications, full-access mode or approval bypass. Its handoff uses supported `t3 app PATH`; it must point at the owner's business folder, not the public bootstrap clone. Use actual Settings controls for project defaults not exposed by t3.json. Record which settings were effective versus merely written.
 
 The Codex runtime may be managed by T3; prefer the functioning provider. Standalone `codex login status` can report disconnected when managed T3 auth is working. If testing a direct CLI provider, the helper/device must authorize its own login. Never copy another device's token or Codex home.
+
+## Cloudflare through the `cf` CLI
+
+The owner's websites, apps, forms, databases and APIs live on their own Cloudflare account. Cloudflare's free plans cover a small business's site, Workers, D1 database and storage; check current limits with `cf docs search` before promising a fit, and never turn on a paid plan without the owner's yes. Use Cloudflare's official CLI, `cf` (npm package `cf`, source https://github.com/cloudflare/cf), for sign-in, creating resources and deploying. Do not swap in another host or a hosting skill the agent happens to have.
+
+1. Node. `cf` needs Node 22.23+, 24.22+ or 26.12+. Reuse a working Node in that range. Otherwise install the current LTS without admin rights: with Homebrew present, `brew install node`; without it, download the official macOS tarball from nodejs.org, check it against that release's `SHASUMS256.txt`, and unpack it under `~/.local/node`, putting its `bin` on PATH for the agent's shells. Do not use sudo or change the owner's shell profile without saying so.
+2. Install: `npm install -g cf@latest`, then `cf --version`. Record the version.
+3. Sign in: run `cf auth login`. It opens Cloudflare's sign-in in the browser. Tell the owner exactly what they will see. If they have no account, they choose Sign up there and create a free one. Their password, email code and 2FA stay on Cloudflare's page; never ask for them in chat. They approve the access `cf` asks for.
+4. Verify with `cf auth whoami` and record the account name (not tokens) in setup.json as `cloudflare: verified`. `cf auth scopes` shows what was granted. If sign-in cannot finish now, record `waiting_for_owner` with the exact next step.
+5. Find commands with `cf cli search "<what you want to do>"` and documentation with `cf docs search "<question>"`, as `cf` itself asks. Keep those queries free of names, domains, emails and account or resource IDs. Typical path: `cf init` or your own project, `cf d1 create` and `cf d1 migrations apply` for data, `cf deploy` to publish. A first deploy goes to the account's free `workers.dev` address; a custom domain is a separate decision with its own cost, and buying one is the owner's go.
 
 ## OpenCode Browse (OCB)
 

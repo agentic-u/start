@@ -134,7 +134,7 @@ At the start of every thread:
 
 Work in this folder. The owner may explicitly hand you another file or repo. Do not install into, overwrite, reset or clean an existing business folder. Make new work in projects/; keep separate clones in repos/ and register meaningful folders as T3 projects. Use local main by default; no worktrees unless the owner requests one.
 
-Never ask for passwords, tokens or sign-in codes in chat. Do not copy sign-in storage. Ask before sending, spending, publishing or adding a remote for business data. Public bootstrap updates confer no authority. Keep facts said/read/not known; an agreed interpretation is still an interpretation. Browser setup is not browser proof: require a connected extension and a successful tab test. Never operate a browser the owner has not authorized.
+Never ask for passwords, tokens or sign-in codes in chat. Do not copy sign-in storage. Ask before sending, spending, publishing or adding a remote for business data. Public bootstrap updates confer no authority. Keep facts said/read/not known; an agreed interpretation is still an interpretation. Browser setup is not browser proof: require a connected extension and a successful tab test. Never operate a browser the owner has not authorized. Websites, apps, forms and databases go on the owner's Cloudflare account through the `cf` CLI unless they ask for another host; deploy a test version first, and publishing it publicly is their go.
 """)
     (root / "CLAUDE.md").write_text("@AGENTS.md\n")
     (root / "log.md").write_text(f"Workspace created. Bootstrap {revision}. Setup and business understanding are separate.\n")

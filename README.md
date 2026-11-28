@@ -8,7 +8,7 @@ Your agent starts with what you already have. If you need setup, it prepares a b
 
 **For the agent:** read [BOOTSTRAP.md](BOOTSTRAP.md) in full. Follow the person's actual request and existing state: resume, use a relevant [capability](CAPABILITIES.md), or prepare setup when needed. Use the repository's instructions and companion files; record the commit followed. Do not require the AgenticU runtime/CLI or repeat onboarding to do business work.
 
-This is an early Mac-first release under test. The setup includes local Git, Codex defaults, T3 project configuration and OpenCode Browse. Browser extension installation/pairing and account sign-ins can need the person's involvement; continue independent business work while a connection is waiting. Installing an extension is not proof that browser control works.
+This is an early Mac-first release under test. The setup includes local Git, Codex defaults, T3 project configuration, OpenCode Browse connected to their browser, and their Cloudflare account through Cloudflare's `cf` CLI, so the agent can build and deploy websites and apps for them. The agent walks the person through the steps only they can do: the browser extension's permission and Cloudflare sign-up or sign-in. Installing an extension is not proof that browser control works.
 
 Setup sends no business messages, spends no money and publishes no business files. Later business work uses only the authority the person actually gives. This repository is public; their business records stay separate and are not published by following it.
 
