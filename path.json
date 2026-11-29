@@ -1,0 +1,493 @@
+{
+  "format": 1,
+  "source": "house-of-houses docs/design/agenticu-hear-you-path.json (Members nodes) and the clip library 2026-11-28-v1",
+  "clip_library": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/clips.json",
+  "start": {
+    "after_paste": [
+      {
+        "id": "line-pasted-done",
+        "video": null,
+        "text": "That's it, you're in. From here your staff runs the show, and I'll be right there in your thread at every step.",
+        "missing": "Not recorded yet; say this line as text.",
+        "purpose": "done"
+      }
+    ]
+  },
+  "connective": [
+    {
+      "id": "g-welcome",
+      "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-welcome.mp4",
+      "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-welcome.jpg",
+      "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-welcome.vtt",
+      "says": "What's up? You're about to move your staff in. It does almost everything and when it needs you, I'll be here.",
+      "seconds": 7.45,
+      "purpose": "connective"
+    },
+    {
+      "id": "g-hold-on",
+      "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-hold-on.mp4",
+      "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-hold-on.jpg",
+      "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-hold-on.vtt",
+      "says": "Hold on, before we get to that, there's one thing that makes this whole thing work way better and you don't have that yet. So hold on, 10 minutes.",
+      "seconds": 9.6,
+      "purpose": "connective"
+    },
+    {
+      "id": "g-done-next",
+      "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-done-next.mp4",
+      "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-done-next.jpg",
+      "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-done-next.vtt",
+      "says": "Beautiful. That's done. On to the next one.",
+      "seconds": 3.1,
+      "purpose": "connective"
+    },
+    {
+      "id": "g-hard-one",
+      "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-hard-one.mp4",
+      "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-hard-one.jpg",
+      "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-hard-one.vtt",
+      "says": "This next one is the one that people find hard. It's fine. Here's why.",
+      "seconds": 5,
+      "purpose": "connective"
+    },
+    {
+      "id": "g-you-did-it",
+      "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-you-did-it.mp4",
+      "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-you-did-it.jpg",
+      "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-you-did-it.vtt",
+      "says": "You just did something that most business owners never get around to doing. Seriously.",
+      "seconds": 4.8,
+      "purpose": "connective"
+    },
+    {
+      "id": "g-tomorrow",
+      "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-tomorrow.mp4",
+      "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-tomorrow.jpg",
+      "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/g-tomorrow.vtt",
+      "says": "Close the laptop. Tomorrow morning your staff will have a report for you about how things went over the night. With some questions. In the morning, just answer it out loud like we've been doing.",
+      "seconds": 12.25,
+      "purpose": "connective"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "house-made",
+      "title": "A house of their own",
+      "needs": [],
+      "owner_only": "Approving the agent to make a folder and install its tools.",
+      "owner_does": "Pastes the one line and says yes to the first permission.",
+      "done_when": "The business folder exists with its manifest and opens as its own T3 project.",
+      "clips": [
+        {
+          "id": "house-made-hump",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/house-made-hump.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/house-made-hump.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/house-made-hump.vtt",
+          "says": "Okay, so it's asking to make a folder and set things up. Everything lives in one folder with your company's name on it on your machine. So say yes",
+          "seconds": 9.65,
+          "purpose": "hump"
+        },
+        {
+          "id": "house-made-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/house-made-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/house-made-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/house-made-done.vtt",
+          "says": "All right, that's your house. It's yours on your computer. Nobody can take it from you",
+          "seconds": 6.2,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Talks instead of types",
+      "needs": [
+        "house-made"
+      ],
+      "owner_only": "Granting microphone permission.",
+      "owner_does": "Turns on dictation and speaks their next message.",
+      "done_when": "The owner's next message arrives by voice.",
+      "clips": [
+        {
+          "id": "voice-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/voice-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/voice-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/voice-why.vtt",
+          "says": "So from now on, just talk to it. Hit the little microphone button, just like you'd talk to someone good who works for you. And that's going to be the biggest single change that you'll make today.",
+          "seconds": 13.2,
+          "purpose": "why"
+        },
+        {
+          "id": "voice-hump",
+          "video": null,
+          "text": "Your Mac's going to ask about the microphone. Say yes. Then just hold the button and talk.",
+          "missing": "Not recorded yet; say this line as text.",
+          "purpose": "hump"
+        },
+        {
+          "id": "voice-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/voice-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/voice-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/voice-done.vtt",
+          "says": "Alright, there it is. You're directing now, not typing. This is huge. You may not realize it yet, but this is massive.",
+          "seconds": 6.85,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "title": "Staff can use their browser",
+      "needs": [
+        "house-made"
+      ],
+      "owner_only": "Installing the extension and typing the code.",
+      "owner_does": "Adds the browser extension and enters the pair code.",
+      "done_when": "The tab test passes: a tab opened, read and closed by the staff.",
+      "clips": [
+        {
+          "id": "browser-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-why.vtt",
+          "says": "So your staff needs to use a browser just like you do, so it can take a lot of those things off your plate as soon as you're comfortable with them doing that. important go get this set up now.",
+          "seconds": 11.8,
+          "purpose": "why"
+        },
+        {
+          "id": "browser-hump",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-hump.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-hump.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-hump.vtt",
+          "says": "It'll use your browser right in front of you. It'll give you a little code so add the extension type the code in that's it.",
+          "seconds": 11.2,
+          "purpose": "hump"
+        },
+        {
+          "id": "browser-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/browser-done.vtt",
+          "says": "Boom now we're paired. It can look things up for you right now. It can take actions. It can run your browser. It won't do anything without asking you, but now you have something that can use the computer for you.",
+          "seconds": 11.7,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "title": "Can build and publish online",
+      "needs": [
+        "browser"
+      ],
+      "owner_only": "The sign-up or sign-in and the approval.",
+      "owner_does": "Signs in to Cloudflare and approves the cf tool.",
+      "done_when": "cf auth whoami succeeds.",
+      "clips": [
+        {
+          "id": "cloudflare-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-why.vtt",
+          "says": "So this lets your staff build real things for you on the internet on your own account that you own. Whether it's little tools internally for yourself, for your team, you want to take booking or billing, database orders, whatever it might be. Cloudflare is free. At some point you might want to upgrade to the $5 plan. They give you everything you might need in order to build basically any kind of thing, app, tool, whatever you might need or your staff might need. So absolutely worth it.",
+          "seconds": 35.6,
+          "purpose": "why"
+        },
+        {
+          "id": "cloudflare-hump",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-hump.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-hump.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-hump.vtt",
+          "says": "Sign in, approve. Your password never goes near the agent.",
+          "seconds": 4.15,
+          "purpose": "hump"
+        },
+        {
+          "id": "cloudflare-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/cloudflare-done.vtt",
+          "says": "All right done it can put things live now test version first always",
+          "seconds": 5.8,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "title": "The staff knows the story",
+      "needs": [
+        "voice"
+      ],
+      "owner_only": "All of it: only they know why they started.",
+      "owner_does": "Tells the business out loud, starting with why they started it, then fills the holes it asks about.",
+      "done_when": "picture.md exists with every section, every claim marked said, read or not known, and the owner has reviewed it.",
+      "clips": [
+        {
+          "id": "story-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/story-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/story-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/story-why.vtt",
+          "says": "All right, so now let's help staff get to know your business a little bit I want you to tell it about the business like you tell a friend who's good with business Start with why you started it go as long as you want",
+          "seconds": 12.75,
+          "purpose": "why"
+        },
+        {
+          "id": "story-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/story-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/story-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/story-done.vtt",
+          "says": "Read what it wrote. If it says something you've always felt but never said out loud, that's how you know it's listening.",
+          "seconds": 5.4,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "first-source",
+      "title": "One real source connected",
+      "needs": [
+        "story",
+        "browser"
+      ],
+      "owner_only": "Signing in, typing any password into the private card.",
+      "owner_does": "Connects one place the business lives, read-only: email, files or documents.",
+      "done_when": "The staff answers a real question about the business from that source and shows where it found it.",
+      "clips": [
+        {
+          "id": "first-source-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-why.vtt",
+          "says": "Now we let us see where your business actually lives. One thing at a time. Read only first so it can look but not touch.",
+          "seconds": 5.45,
+          "purpose": "why"
+        },
+        {
+          "id": "first-source-hump",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-hump.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-hump.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-hump.vtt",
+          "says": "When it needs a password, it gives you a private box. I can't see what you type there, neither can it.",
+          "seconds": 5.2,
+          "purpose": "hump"
+        },
+        {
+          "id": "first-source-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-source-done.vtt",
+          "says": "Watch what it finds. It's usually something you forgot.",
+          "seconds": 2.8,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "The owner set the limits",
+      "needs": [
+        "story"
+      ],
+      "owner_only": "The decision itself.",
+      "owner_does": "Says what the staff may do alone, what it prepares for a yes, and what it never does.",
+      "done_when": "A limits record exists in the house and the staff states it back.",
+      "clips": [
+        {
+          "id": "limits-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/limits-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/limits-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/limits-why.vtt",
+          "says": "Three buckets. things it just does, things it gets ready for your eyes, things it never does. Start strict, loosen as it earns.",
+          "seconds": 6.35,
+          "purpose": "why"
+        },
+        {
+          "id": "limits-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/limits-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/limits-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/limits-done.vtt",
+          "says": "Good, you're the boss of it now, officially.",
+          "seconds": 2.55,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "first-job",
+      "title": "One real job done and approved",
+      "needs": [
+        "first-source",
+        "limits"
+      ],
+      "owner_only": "Naming the job and the yes.",
+      "owner_does": "Names the job they've been carrying and approves the result.",
+      "done_when": "A real result exists in the business, shown to and approved by the owner, recorded in the log.",
+      "clips": [
+        {
+          "id": "first-job-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-job-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-job-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-job-why.vtt",
+          "says": "What's the thing you've been carrying around for months? The one you never get to. Say it, that's the first job.",
+          "seconds": 4.85,
+          "purpose": "why"
+        },
+        {
+          "id": "first-job-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-job-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-job-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/first-job-done.vtt",
+          "says": "That exists now, this morning it didn't. That's what having a staff means.",
+          "seconds": 3.85,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "title": "Staff in their pocket",
+      "needs": [
+        "first-job"
+      ],
+      "owner_only": "Installing and pairing on the phone.",
+      "owner_does": "Puts T3 on their phone and sends one request from it.",
+      "done_when": "A request sent from the phone ran on the house. (T3's phone path not checked yet.)",
+      "clips": [
+        {
+          "id": "phone-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-why.vtt",
+          "says": "Now put it in your pocket, you'll run your business from your phone after this.",
+          "seconds": 3.35,
+          "purpose": "why"
+        },
+        {
+          "id": "phone-hump",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-hump.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-hump.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-hump.vtt",
+          "says": "Get the app on your phone and pair it, then go sit on the couch and ask it for something.",
+          "seconds": 3.6,
+          "purpose": "hump"
+        },
+        {
+          "id": "phone-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/phone-done.vtt",
+          "says": "You just ran your business from the couch. You have a staff.",
+          "seconds": 3.2,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "university",
+      "title": "House connected to the university",
+      "needs": [
+        "house-made"
+      ],
+      "owner_only": "The approval click.",
+      "owner_does": "Says yes when the staff offers to connect, approves one page.",
+      "done_when": "The CLI reports the house signed in to Agentic U. (CLI not built.)",
+      "clips": [
+        {
+          "id": "university-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-why.vtt",
+          "says": "Connect your house to the university so your staff gets everything I publish. Your data stays yours.",
+          "seconds": 4.25,
+          "purpose": "why"
+        },
+        {
+          "id": "university-hump",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-hump.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-hump.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-hump.vtt",
+          "says": "A page opens showing what it can see and what it can't. Approve it.",
+          "seconds": 3.75,
+          "purpose": "hump"
+        },
+        {
+          "id": "university-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/university-done.vtt",
+          "says": "All right, you're connected. You'll be hearing from me.",
+          "seconds": 2.45,
+          "purpose": "done"
+        }
+      ],
+      "stub": "The university CLI is not built yet. Play the clips, tell the owner it is coming, and record this node as stubbed."
+    },
+    {
+      "id": "brief",
+      "title": "A morning brief set",
+      "needs": [
+        "first-source",
+        "university"
+      ],
+      "owner_only": "Choosing the time, answering.",
+      "owner_does": "Agrees to a morning brief and answers the first one out loud.",
+      "done_when": "A scheduled brief exists and the first one was delivered and answered.",
+      "clips": [
+        {
+          "id": "brief-why",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/brief-why.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/brief-why.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/brief-why.vtt",
+          "says": "Every morning your staff tells you what happened and what needs you. Pick a time.",
+          "seconds": 3.3,
+          "purpose": "why"
+        },
+        {
+          "id": "brief-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/brief-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/brief-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/brief-done.vtt",
+          "says": "That's your first morning brief. Answer it out loud. That's the whole job now.",
+          "seconds": 3.6,
+          "purpose": "done"
+        }
+      ]
+    },
+    {
+      "id": "hear-you",
+      "title": "The house can hear new orders",
+      "needs": [
+        "voice",
+        "phone",
+        "first-job",
+        "cloudflare",
+        "university",
+        "brief"
+      ],
+      "owner_only": null,
+      "owner_does": "Nothing new; the staff tells them the house is ready.",
+      "done_when": "Every node it needs is true with receipts; the staff announces it and shows the first order.",
+      "clips": [
+        {
+          "id": "hear-you-done",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/hear-you-done.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/hear-you-done.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/hear-you-done.vtt",
+          "says": "Your house can hear me now. From now on when I publish something, your staff can run it for you.",
+          "seconds": 4.2,
+          "purpose": "done"
+        },
+        {
+          "id": "hear-you-first-order",
+          "video": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/hear-you-first-order.mp4",
+          "poster": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/hear-you-first-order.jpg",
+          "captions": "https://pub-a8615f51767b4fac9c6b5b8df93d0b3c.r2.dev/members/2026-11-28/v1/hear-you-first-order.vtt",
+          "says": "Here's the first one. Tap it and watch what it does with your business.",
+          "seconds": 3.15,
+          "purpose": "why"
+        }
+      ]
+    }
+  ]
+}

@@ -50,6 +50,31 @@ class WorkspaceTest(unittest.TestCase):
             workspace.initialize("Test Business", self.parent)
         self.assertEqual(list(root.iterdir()), [root / "keep.txt"])
 
+    def test_path_receipts_follow_needs_order(self):
+        root = Path(workspace.initialize("Test Business", self.parent)["root"])
+        self.assertEqual(workspace.path_state(root)["next"], "house-made")
+        with self.assertRaises(ValueError):
+            workspace.write_receipt(root, "voice", "done", "spoke a message", ["voice-why"])
+        workspace.write_receipt(root, "house-made", "done", "folder opened as T3 project", ["house-made-hump"])
+        state = workspace.write_receipt(root, "voice", "waiting_for_owner", "microphone prompt pending", [])["path"]
+        self.assertEqual(state["status"]["voice"], "waiting_for_owner")
+        self.assertIn("voice", state["ready"])
+        with self.assertRaises(ValueError):
+            workspace.write_receipt(root, "story", "stubbed", "skip", [])
+        with self.assertRaises(ValueError):
+            workspace.write_receipt(root, "house-made", "done", "   ", [])
+        receipt = json.loads((root / ".agenticu/path/house-made.json").read_text())
+        self.assertEqual(receipt["clips_shown"], ["house-made-hump"])
+
+    def test_threshold_needs_every_required_node(self):
+        root = Path(workspace.initialize("Test Business", self.parent)["root"])
+        nodes, order = workspace.path_nodes()
+        for node_id in order:
+            status = "stubbed" if "stub" in nodes[node_id] else "done"
+            state = workspace.write_receipt(root, node_id, status, f"observed {node_id}", [])["path"]
+        self.assertTrue(state["threshold_reached"])
+        self.assertIsNone(state["next"])
+
     def test_invalid_journal_is_preserved_and_refused(self):
         root = Path(workspace.initialize("Test Business", self.parent)["root"])
         journal = root / ".agenticu/events.jsonl"

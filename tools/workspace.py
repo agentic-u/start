@@ -144,6 +144,57 @@ Never ask for passwords, tokens or sign-in codes in chat. Do not copy sign-in st
     return {"root": str(root), "existing": False, "state": state}
 
 
+RECEIPT_STATUSES = {"done", "stubbed", "waiting_for_owner"}
+
+
+def path_nodes():
+    document = json.loads((REPO / "path.json").read_text())
+    if document.get("format") != 1:
+        raise ValueError("Unsupported path format")
+    return {node["id"]: node for node in document["nodes"]}, [node["id"] for node in document["nodes"]]
+
+
+def path_state(root):
+    nodes, order = path_nodes()
+    folder = root / ".agenticu/path"
+    receipts = {}
+    for node_id in order:
+        file = folder / f"{node_id}.json"
+        if file.exists():
+            receipts[node_id] = json.loads(file.read_text())
+    satisfied = {node_id for node_id, receipt in receipts.items() if receipt["status"] in {"done", "stubbed"}}
+    remaining = [node_id for node_id in order if node_id not in satisfied]
+    ready = [node_id for node_id in remaining if all(need in satisfied for need in nodes[node_id]["needs"])]
+    return {"order": order, "status": {node_id: receipts.get(node_id, {}).get("status", "not_started") for node_id in order},
+            "next": ready[0] if ready else None, "ready": ready, "threshold_reached": not remaining}
+
+
+def write_receipt(root, node_id, status, evidence, clips_shown):
+    nodes, _ = path_nodes()
+    if node_id not in nodes:
+        raise ValueError(f"Unknown path node {node_id}; read path.json for the node ids")
+    if status not in RECEIPT_STATUSES:
+        raise ValueError(f"Receipt status must be one of {sorted(RECEIPT_STATUSES)}")
+    if not evidence.strip():
+        raise ValueError("A receipt needs evidence: what was observed that meets done_when")
+    node = nodes[node_id]
+    if status == "stubbed" and "stub" not in node:
+        raise ValueError(f"{node_id} cannot be stubbed; only nodes marked stub in path.json can")
+    with locked(root):
+        state = path_state(root)
+        unmet = [need for need in node["needs"] if state["status"][need] not in {"done", "stubbed"}]
+        if status != "waiting_for_owner" and unmet:
+            raise ValueError(f"{node_id} needs {unmet} first; finish them in path order")
+        manifest = json.loads((root / ".agenticu/workspace.json").read_text())
+        receipt = {"node": node_id, "title": node["title"], "status": status, "done_when": node["done_when"],
+                   "evidence": evidence.strip(), "clips_shown": clips_shown, "at": datetime.now(timezone.utc).isoformat(),
+                   "bootstrap_revision": manifest["bootstrap_revision"]}
+        folder = root / ".agenticu/path"
+        folder.mkdir(exist_ok=True)
+        atomic_write(folder / f"{node_id}.json", json.dumps(receipt, indent=2) + "\n")
+        return {"receipt": receipt, "path": path_state(root)}
+
+
 def handoff(root):
     manifest = json.loads((root / ".agenticu/workspace.json").read_text())
     candidate = Path.home() / ".t3/bin/t3"
@@ -163,7 +214,7 @@ def main():
     init = commands.add_parser("init")
     init.add_argument("--name", required=True)
     init.add_argument("--parent", type=Path, default=Path.home() / "AgenticU")
-    for name in ["status", "answer", "checkpoint", "handoff"]:
+    for name in ["status", "answer", "checkpoint", "handoff", "path", "receipt"]:
         command = commands.add_parser(name)
         command.add_argument("--root", type=Path, required=True)
         if name == "answer":
@@ -171,6 +222,11 @@ def main():
         if name == "checkpoint":
             command.add_argument("--phase", choices=sorted(PHASES), required=True)
             command.add_argument("--question", required=True)
+        if name == "receipt":
+            command.add_argument("--node", required=True)
+            command.add_argument("--status", choices=sorted(RECEIPT_STATUSES), required=True)
+            command.add_argument("--evidence-file", type=Path, required=True)
+            command.add_argument("--clip", action="append", default=[], help="A clip id shown at this node; repeat")
     args = parser.parse_args()
     if args.command == "init":
         result = initialize(args.name, args.parent)
@@ -185,6 +241,10 @@ def main():
             result = record(root, {"kind": "checkpoint", "phase": args.phase, "question": args.question})
         elif args.command == "handoff":
             result = handoff(root)
+        elif args.command == "path":
+            result = path_state(root)
+        elif args.command == "receipt":
+            result = write_receipt(root, args.node, args.status, args.evidence_file.read_text(), args.clip)
     print(json.dumps(result, indent=2))
 
 
