@@ -1,5 +1,9 @@
 # Qualification record
 
+## Public updates without university login, 2026-11-29
+
+UPDATES.md and the house continuation template now specify a separate official starter clone and first-turn-of-local-day source/feed check. Ryan authorized publishing the prepared feed. House of Houses 827d086 passed its normal check/test hooks, planned only AgenticU and its build as updates, and deployed those with account/database resources unchanged. An anonymous request to https://agenticu.surf/updates.json returned 200 application/json and all 934 bytes matched the checked build (SHA-256 ae6bc9031b3215d2ba8e7fb2716f5a7843f54d13aed010dbd1689f3e57b9fb5d). A second request with the returned ETag produced 304, qualifying conditional retrieval without another body download. This proves public distribution without CLI login; it does not qualify a recipient's full daily fetch, review and adoption cycle, npm installation or authenticated sync.
+
 ## Actual desktop arrival and local-history rehearsal, 2026-11-29
 
 The [actual T3 rehearsal](docs/rehearsal-2026-11-29.md) entered through the public URL at aca1dd4 and exercised the rendered welcome/video, explicit go-ahead, local house and business space, real T3 project registration/readback, unchanged permission mode, deferred connections, and useful quote comparison with an interactive house-progress view. It passed that local path after generic provider 400 failures were recovered by restarting only the helper T3 app on Ryan's instruction. Failed continuations and the failed fresh recovery remain retained; this was not an uninterrupted pass.
