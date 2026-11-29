@@ -6,6 +6,7 @@ These are invitations, not requirements. Choose what helps; defer or skip the re
 | --- | --- | --- | --- |
 | Give the go-ahead for your house | Not checked | — | Read the original request; don't ask twice |
 | Establish your house and its T3 project | Not checked | — | Check the actual folder and project root |
+| Keep recoverable local history | Not checked | — | Verify the first local commit, or record opt-out/prerequisite |
 | Connect to Agentic University | Not checked | — | Check the supported release and connection |
 | Direct your staff from your phone | Not tried | — | Pair, then run a harmless request |
 | Speak a message with the microphone | Not reported | — | Invite a spoken reply |

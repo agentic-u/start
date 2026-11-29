@@ -8,6 +8,7 @@ Record each milestone only from what happened: source filename/observation, time
 
 - Go-ahead for the house. The explicit original setup request can supply it; don't ask twice.
 - Personal house and project established. File creation and T3 root readback are separate observations.
+- Recoverable local history. VERSIONING.md makes it a default with opt-out. Verify an actual first commit, not just .git; a missing prerequisite stays pending and useful independent work continues.
 - University connected. Pending release/sign-in stays pending; local work continues.
 - Phone paired and a request run from it. Pairing shown is not the same as a working request.
 - First message spoken with the microphone. Owner-reported is enough for this coaching milestone; distinguish that from observed audio telemetry.

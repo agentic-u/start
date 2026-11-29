@@ -10,7 +10,7 @@ BOOTSTRAP.md owns routing and first exchanges. SETUP.md owns native-file establi
 
 The first response celebrates actual arrival, shows observed foundation versus proposed house state, explains what the go-ahead means, offers concrete possibilities and invites establishment unless the setup request already authorized it. An explicit request to set up is not followed by a redundant permission question. A bare URL alone doesn't authorize installation.
 
-The staff creates a personal house with native file tools after authorization, normally ~/AgenticU/house/. It registers the house through supported T3 tools and reads back the root. A business institution is created separately only when identified; existing business workspaces stay in place. No business name, Python, Node, SDK or runtime installation is needed for arrival. Git is optional local history, not a gate.
+The staff creates a personal house with native file tools after authorization, normally ~/AgenticU/house/. It registers the house through supported T3 tools and reads back the root. A business institution is created separately only when identified; existing business workspaces stay in place. No business name, Python, Node, SDK or runtime installation is needed for arrival. Ryan's subsequent direction makes local Git history a default with opt-out: verify the first commit, checkpoint checked work before ending turns, and review/commit stable leftovers from any session on the first turn of each local day (VERSIONING.md). Don't stage over active writers; coordinate their checkpoint, and escalate actual destructive choices rather than routine cleanup. Missing Git or a decline is recorded without blocking independent work. Use effective identity or the documented repository-local staff identity; no global identity change or remote is implied.
 
 Exact messages and supplied material live as original files under sources/. handoff.md records the most recently consumed source, actual state, results and the next action. After interruption, newer originals override an outdated handoff: never ask the saved answer again. This replaces the old Python workspace/checkpoint/path tool and path.json; no migration reader or dual receipts are introduced. Historical qualified runs still describe their actual old revisions in EVIDENCE.md.
 
@@ -30,6 +30,8 @@ The fresh university CLI in packages/university-cli authenticates, syncs, reads 
 
 The CLI reads the path-profile-owned lock/attempt/grant schemas and does not write those capability records. Their supported writer/distribution is a separate missing integration. Local handoff observations aren't serialized into a fake lock. The house remains usable; university telemetry/readiness remains explicitly incomplete.
 
+Ryan's next direction adds a local official starter clone and a first-turn-of-day source/update check without requiring the connected CLI. UPDATES.md owns this recipient protocol: review fetched changes, fast-forward a clean clone only at a safe boundary, retain private choices and local edits, record last attempt/success and announcements seen, and continue local work on a named network failure. House of Houses b5ba9af has npm distribution selected in HEL-1177 but packaging/qualification pending. The university site's new public JSON Feed 1.1 is prepared separately; `/updates.json` returned 404 at the live check, while map and clips returned 200. No feed deployment or recipient daily-cycle pass is claimed yet.
+
 ## Upstream pass and source pins
 
 - T3 Code b99dab9495e68c4b118c062a9a46d09c154aadaa, MIT: docs/user/t3-json.md, apps/server/src/project/ProjectService.test.ts (project creation normalizes/readbacks root), T3ProjectFileLoader tests. Retain supported local-workspace t3.json and native project-create/read or t3 app. Remove the action opening a mandatory business picture. Current host tool contracts were inspected: thread update cannot change its project/workspace, and context transfer is not a cross-project move. Do not promise this thread moves when another project opens.
@@ -40,6 +42,8 @@ The CLI reads the path-profile-owned lock/attempt/grant schemas and does not wri
 - OpenAI Codex c775dd3c332de1b69b25a4580f6c5bc44b94e284, Apache-2.0: project trust/config loading informed the optional settings helper. Preserve effective-value versus written-config distinction. No auth/trust/sandbox changes.
 
 No upstream implementation code is copied. Native host/file interfaces already perform this work; a new house runtime would add a prerequisite without serving this caller.
+
+Local history uses Git's existing repository config/commit contracts rather than a new checkpoint engine: https://git-scm.com/docs/git-config and https://www.rfc-editor.org/info/rfc2606/ were inspected for local identity and the reserved staff address. A real helper-house first commit and a deliberately seeded stable unfinished note exercise the initial checkpoint and prior-session sweep. These are staff instructions and observed cases, not an enforced guarantee under concurrent writers or forced termination.
 
 ## Verification scope
 

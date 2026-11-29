@@ -18,7 +18,7 @@ Use templates/arrival.html for the welcome and templates/house.html afterward. F
 
 Address a person who already leads people: give direction, ask for options, inspect work and decide what happens next. Offer concrete possibilities: research a decision with sources, make something useful from files, tackle work they keep postponing. Additional tools/access may be needed for particular work; do not claim all possibilities are installed.
 
-Explain the go-ahead: a personal house on their computer, its own T3 project, and an offered university connection. Show proposed versus actual state. Invite one decision, **Shall I set up your house?**, unless already authorized. They can instead ask a question or name work. No business-name form or forced quest/order/explore vocabulary.
+Explain the go-ahead: a personal house on their computer with local recoverable history by default, its own T3 project, and an offered university connection. History is kept locally, not published, and the principal can decline it. Show proposed versus actual state. Invite one decision, **Shall I set up your house?**, unless already authorized. They can instead ask a question or name work. No business-name form or forced quest/order/explore vocabulary.
 
 ## After the go-ahead
 
@@ -31,7 +31,7 @@ Explain the go-ahead: a personal house on their computer, its own T3 project, an
 
 Keep the small local onboarding.md checklist from ONBOARDING.md visible in the house view: go-ahead, house, university, phone, microphone, first long ramble, business understanding, candidate constraints, recurring work and ambitions they haven't had capacity to pursue. These are recommended big moves, not gates or another readiness engine. Encourage the five-minute-plus ramble and explain T3's per-recording five-minute cap: it transcribes into the draft, restarting the mic appends to that same message, and they send when done. Let them finish before interpreting.
 
-Before ending, save observations, exact source references, result paths, unresolved work and the next action in handoff.md. Tell them how to return to the verified project. A usable local house can coexist with pending university or phone access; don't claim the map's full set-up milestone while university is pending.
+Before ending, save observations, exact source references, result paths, unresolved work and the next action in handoff.md. Follow VERSIONING.md: review, check, commit this staff's changes locally and verify the checkpoint, unless history was declined or is explicitly pending. Tell them how to return to the verified project. A usable local house can coexist with pending university, phone or history; don't claim an unverified checkpoint or the map's full set-up milestone while university is pending.
 
 ## Continue without re-explaining
 

@@ -10,11 +10,13 @@ Create the unoccupied root and these folders using native file tools: `sources/`
 
 Use the host's project-create/read tools to register the root. Otherwise use supported `t3 app ABSOLUTE_ROOT` after checking its actual availability/help. Read back the project root. Registration doesn't move this thread; continue here and tell them where future threads belong. Record failures specifically instead of assigning path/terminal homework.
 
-Git is useful for local history when available: check `git --version`, initialize local main only in a new non-nested root. A house is not blocked on Git. On macOS a missing Git may need Apple's command line tools and owner OS approval. Install them only when needed, not as a universal opening step. Don't invent Git identity, change global settings, add a remote or publish business data.
+Set up local version history by default unless declined: follow VERSIONING.md, check `git --version`, initialize local main only in a new non-nested root, preserve effective identity or use the documented repository-local staff identity, and make and verify the first commit. A .git directory without a commit isn't a working checkpoint. Missing Git may require Apple's command line tools and owner OS approval; record pending history and continue independent work rather than blocking everything. Never invent the principal's identity, change global settings, add a remote or publish business data as part of this default.
 
 A business institution is a separate space when identified, normally institutions/<chosen-name>/, with its own instructions/sources/work/permissions. Keep an established business checkout in place and reference it. Do not ask a business name to establish the personal house.
 
 ## Continuity without a runtime
+
+Retain the verified official starter clone outside private house history and record its revision/path. Follow UPDATES.md for first-turn-of-day source and public university update checks, even before university sign-in. The daily check accompanies history hygiene; it is not a prerequisite of the principal's first useful task.
 
 The staff uses native file tools. No Python, Node or AgenticU runtime installation is required for house creation, source preservation or presentation. Save exact answers in new files under sources/ before interpretation or another question, then update handoff.md with the newest source consumed and next action. A new thread checks for source answers newer than the handoff before repeating anything.
 
@@ -29,6 +31,8 @@ The optional staff tool `python3 tools/codex_settings.py --binary ABSOLUTE_CODEX
 Observe actual T3 permission mode using supported host controls or show the owner the real Settings control. Don't assume a built-in mode or select full access. Explain access scope, independent work and approval. Store the principal's exact decisions in permissions.md; these don't change host/service enforcement. The fresh university schemas and connection are in UNIVERSITY.md; the older runtime is unrelated.
 
 ## Optional tool acquisition
+
+If T3 returns a provider error before staff can act, preserve the actual request and error; don't mark setup or a pending external action complete. T3-managed authentication can differ from standalone Codex login status. In the 2026-11-29 rehearsal, authenticated managed Codex returned generic 400 errors on continuations and a fresh conversation; a diagnostic dry run found no repairs, and restarting only the helper's T3 app on the owner's instruction restored the original conversation. This is one observed recovery, not proof of the cause or a universal retry policy. Preserve native transcripts and local work before restarting; coordinate any other active work and do not clear app data, change accounts or copy credentials as a speculative fix.
 
 Use the working provider's native capabilities and existing tools first. mise is a useful staff tool/version manager when selected projects need managed versions; it isn't a prerequisite of arrival. Use its official current install instructions only when required. The same applies to Apple command line tools, Node, browser control and hosting. Record actual version/effective access and failure/next step in handoff.md. Don't impose one provider's tools on another functioning provider.
 

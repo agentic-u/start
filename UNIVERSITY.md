@@ -6,7 +6,9 @@ The connection brings authentication, progress sync, the published map, Ryan's c
 
 The fresh university CLI is `agenticu`, built under House of Houses ADR 0053. It is separate from this repository's engineering runtime in RUNTIME.md; never install that runtime as a substitute.
 
-Checked 2026-11-29 against House of Houses 131a1cd: @house-of-houses/university-cli is private, runs from its owner checkout and has no qualified public install route. Its README records live deployed sign-in as unexercised. Do not send recipients to a private checkout, invent an npm package or copy developer credentials. Inspect current official release guidance when this changes. Until a supported distribution exists, record **waiting: university CLI release**, explain briefly and continue local work.
+Checked 2026-11-29 against House of Houses b5ba9af: npm distribution is selected (HEL-1177), but @house-of-houses/university-cli remains private, ships TypeScript with a workspace dependency and has no qualified public install route. Its required account Worker changes are live; installation into a fresh house and deployed CLI sign-in remain unexercised. Do not send recipients to a private checkout, invent an npm package or copy developer credentials. Inspect current official release guidance when this changes. Until a supported distribution exists, record **waiting: university CLI release**, explain briefly and continue local work.
+
+Clone the public starter and check for university announcements independently of login, following UPDATES.md. The public feed and source updates do not need a connected CLI.
 
 ## When a supported release exists
 

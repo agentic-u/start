@@ -1,5 +1,11 @@
 # Qualification record
 
+## Actual desktop arrival and local-history rehearsal, 2026-11-29
+
+The [actual T3 rehearsal](docs/rehearsal-2026-11-29.md) entered through the public URL at aca1dd4 and exercised the rendered welcome/video, explicit go-ahead, local house and business space, real T3 project registration/readback, unchanged permission mode, deferred connections, and useful quote comparison with an interactive house-progress view. It passed that local path after generic provider 400 failures were recovered by restarting only the helper T3 app on Ryan's instruction. Failed continuations and the failed fresh recovery remain retained; this was not an uninterrupted pass.
+
+The same real recipient then made and verified the first private local commit and checkpointed a coordinator-seeded stable unfinished note from outside the recipient's own changes. VERSIONING.md captures Ryan's default, opt-out, daily sweep and concurrent-work rules. The subsequent Opus 5.5 task delivered a silent 70-second 1080p/60fps MP4: producing-agent and independent parent sampled review, full error-free decode, verified hash, source checkpoint 7c01355, and coordinator-observed native T3 playback. Full evidence and limits are in the linked case and private retained originals.
+
 ## Personal-house arrival redesign, 2026-11-29
 
 Ryan approved the welcome/HTML house view, a setup go-ahead, personal house and separate business institution, principal control over scope/autonomy, prominent phone and voice invitations, and work-driven tool acquisition. The source protocol and presentation templates now replace the former linear interview/path tool. The existing recorded welcome is an interim take, not the fuller invitation film.
