@@ -14,7 +14,7 @@ Inspect the current folder, instructions and existing work. Obtain the repositor
 
 Observe local file access, OS, current T3/provider connection and whether a house exists. A working model does not prove a particular paid plan. Do not install packages or start an interview before the invitation.
 
-Use templates/arrival.html for the welcome and templates/house.html afterward. Follow PRESENTATION.md: supported HTML preview/render tools, no web server. Ordinary conversation remains available if rendering is unavailable or unwanted. Play the recorded welcome in CLIPS.md; it is a short existing take, not the fuller invitation film. Missing points are explained by staff, never attributed to Ryan.
+Use templates/arrival.html for the welcome and templates/house.html afterward. Follow PRESENTATION.md: supported HTML preview/render tools, no web server. Ordinary conversation remains available if rendering is unavailable or unwanted. Play the current recorded hello and celebration through CLIPS.md. The owner can keep talking and working while it plays; never make finishing the film an arrival gate. Missing points are explained by staff, never attributed to Ryan.
 
 Address a person who already leads people: give direction, ask for options, inspect work and decide what happens next. Offer concrete possibilities: research a decision with sources, make something useful from files, tackle work they keep postponing. Additional tools/access may be needed for particular work; do not claim all possibilities are installed.
 
