@@ -1,7 +1,5 @@
 {
   "$schema": "https://t3.codes/schema/t3.json",
   "defaultThreadEnvMode": "local",
-  "scripts": [
-    {"name": "Open business picture", "command": "open picture.md", "icon": "play"}
-  ]
+  "scripts": []
 }

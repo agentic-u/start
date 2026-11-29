@@ -1,5 +1,19 @@
 # Qualification record
 
+## Personal-house arrival redesign, 2026-11-29
+
+Ryan approved the welcome/HTML house view, a setup go-ahead, personal house and separate business institution, principal control over scope/autonomy, prominent phone and voice invitations, and work-driven tool acquisition. The source protocol and presentation templates now replace the former linear interview/path tool. The existing recorded welcome is an interim take, not the fuller invitation film.
+
+A fresh GPT-6.1-Sol low recipient read the actual candidate files, created a fictional house using the native-file protocol, copied house instructions, saved separate exact request/authorization sources and filled the handoff. It saved a newer answer before advancing that handoff, then recovered without repeating the answered question. In a separate existing-workspace case it produced a supplier comparison ($755 versus $760) without house setup or a generic intake. The initial explicit setup request supplied authority; a separate fictional go-ahead fixture was not a required second confirmation.
+
+A second independent fresh Sol-low recipient received only the original house sources, instructions, permissions and the before-interruption handoff, not the first recipient's conclusions. It recovered the newer source, advanced the handoff, retained the exact scoped decisions and honored a text preference without repeating setup or the answered question. This was a file/conversation interruption, not a killed T3 process. The first recipient retained snapshots and hashes of the candidate instructions; the second retained its input exclusions and exact-source checks. Full fictional evidence is retained privately under this checkout's .local/arrival-2026-11-29/ and .local/independent-return-2026-11-29/.
+
+Filled invitation and established-house templates were rendered with T3's actual HTML preview at 390px and 728px, with no console errors. The existing welcome poster/video element rendered in the invitation. A digit-bearing slot (T3_STATE) was initially missed by the coordinator's preview substitution; it was corrected before the final preview and PRESENTATION.md now explicitly requires no unresolved slots. These are synthetic observed-state fixtures, not claims of an actual new member's project or connection. No new invitation film, live owner trial, real phone/voice pairing, deployed university authentication, capability-writer integration or business outcome is qualified by this change. UNIVERSITY.md records the actual release/integration gaps rather than claiming setup is complete.
+
+Validation: `mise exec -- pnpm check`, `mise exec -- pnpm test` and `mise exec -- pnpm acceptance:cold-install` passed. The optional native Codex settings API test was skipped because CODEX_TEST_BINARY was not supplied; no effective-settings qualification is inferred. Existing runtime/package tests remain separate from the bounded arrival exercises above.
+
+Older entries below describe their tested revisions; their linear setup sequence and Python journal are historical evidence, not current onboarding instructions.
+
 ## Missing access and one scheduled return, 2026-11-26
 
 A new GPT-6.1-Sol low agent retrieved commit `67a8fd4` and recovery draft-2 in a fresh fictional company folder. Estimates, proposals, finance and crew records were available; a controlled office permission gate blocked inbox reads and sends. It asked for the specific shared-mailbox reading/sending access and continued independent analysis while the asynchronous question was pending. After the operator granted access, it read current histories, excluded declined/deferred customers, reconciled all seven estimates and sent four contained office messages. Original commercial terms and proposals were preserved. No AU runtime was installed.

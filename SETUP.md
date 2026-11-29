@@ -1,32 +1,42 @@
-# Prepare the agent's working environment
+# Establish the house; acquire tools as work needs them
 
-The agent performs these steps. Explain meaningful choices to the owner; do not turn them into a command-line operator. Setup evidence lives in the local business folder, never this public repo.
+Staff performs these steps. The person gives direction, makes meaningful choices and performs owner-only approvals. They never need to type a command.
 
-## Folders, Git and repositories
+## Personal house first
 
-`~/AgenticU/<business>/` is the business T3 project and local Git repository on main. `sources/` holds original material and exact owner words. `projects/` holds useful work. `repos/` holds separate cloned repositories and is ignored by the parent Git repo. Public bootstrap tools live at `~/.local/share/agentic-u/start`.
+After an explicit setup go-ahead, inspect `~/AgenticU/house/` and the current environment. Reuse a house positively identified by its instructions and records. Don't adopt an unrelated folder, nest inside an existing Git repository, create another copy to evade a collision, or move an existing business. If the intended root is ambiguous, ask only that location question.
 
-Check `git --version`. If macOS prompts for Apple's command-line tools, installation needs the person's normal OS approval; this is a prerequisite waiting for the owner, not a successful Git check. Do not run Homebrew/Node installation to fix a broken npm Codex launcher; T3's managed native Codex works independently. Python 3 is required by this release's checkpoint tool; verify it actually executes. If it is missing, record the missing prerequisite and continue only with steps that do not depend on the tool. Do not claim durable onboarding ready before it runs.
+Create the unoccupied root and these folders using native file tools: `sources/`, `projects/`, `institutions/`, `repos/` and `.agenticu/`. Copy templates/house/AGENTS.md, handoff.md and permissions.md, templates/gitignore as .gitignore, and templates/t3.json. Add CLAUDE.md containing `@AGENTS.md`. Fill the handoff's slots, including the exact starter revision/location and source filenames. Save the original request and go-ahead as separate, ordered source files; don't replace their exact text with a summary.
 
-Never set a global Git name/email. Ask which identity to use when a first commit requires it; project-local identity can use their supplied identity. Do not invent an email. Local Git creation needs no account. Adding a business-data remote needs the owner's explicit repository/visibility choice; default any newly authorized business remote to private. The bootstrap repository's public visibility says nothing about the business folder.
+Use the host's project-create/read tools to register the root. Otherwise use supported `t3 app ABSOLUTE_ROOT` after checking its actual availability/help. Read back the project root. Registration doesn't move this thread; continue here and tell them where future threads belong. Record failures specifically instead of assigning path/terminal homework.
 
-Reuse existing repositories in place when the owner points to them. Inspect status before changing them. Do not nest a new Git repository in an existing one or use worktrees unless requested. Register the business folder and meaningful independent project folders through T3's native project tools or CLI; read back the workspace root. Never inspect/edit the T3 SQLite database as a configuration interface.
+Git is useful for local history when available: check `git --version`, initialize local main only in a new non-nested root. A house is not blocked on Git. On macOS a missing Git may need Apple's command line tools and owner OS approval. Install them only when needed, not as a universal opening step. Don't invent Git identity, change global settings, add a remote or publish business data.
 
-## Codex and T3
+A business institution is a separate space when identified, normally institutions/<chosen-name>/, with its own instructions/sources/work/permissions. Keep an established business checkout in place and reference it. Do not ask a business name to establish the personal house.
 
-The AgenticU runtime/CLI is not part of bootstrap setup. Do not install it or follow RUNTIME.md unless the person explicitly asks to work with that runtime. Repository capabilities use the agent's existing tools. Node is installed only for the `cf` CLI (see Cloudflare below), never for the runtime. Do not replace agent configuration to satisfy an unnecessary runtime prerequisite.
+## Continuity without a runtime
 
-The template `.codex/config.toml` sets only GPT-6.1-Sol, low reasoning and live web search. It is project-local and does not contain sign-in state. Codex may ignore project config until the person trusts the folder; do not silently change trust. A T3-selected model can override the file. Verify the current thread model through T3's configuration or CLI readback. Preserve sandbox, approvals, accounts, other MCP servers and existing user preferences.
+The staff uses native file tools. No Python, Node or AgenticU runtime installation is required for house creation, source preservation or presentation. Save exact answers in new files under sources/ before interpretation or another question, then update handoff.md with the newest source consumed and next action. A new thread checks for source answers newer than the handoff before repeating anything.
 
-Read effective defaults with `python3 tools/codex_settings.py --binary ABSOLUTE_CODEX --root BUSINESS_ROOT`. It uses Codex's supported app-server config/read API and prints only these three settings and their source layers. When the owner asks for setup defaults, `--fill-user-defaults` fills only absent values through config/batchWrite in user config, preserving explicit existing values and all other keys. This makes missing defaults available without silently trusting the project. Tell the owner these become defaults for new Codex sessions in this account; current T3 thread choices still win. Do not use this option to replace a different existing preference. No approval/sandbox/trust or sign-in settings are written.
+The source files are the original record; handoff.md is the current reading. Interrupted summary writes are recovered from sources. Never overwrite an original answer. A standalone HTML view is a dated projection, not a second readiness store.
 
-Use `t3.json` for supported local-workspace defaults and project actions. The bootstrap does not prescribe a new environment-wide theme, notifications, full-access mode or approval bypass. Its handoff uses supported `t3 app PATH`; it must point at the owner's business folder, not the public bootstrap clone. Use actual Settings controls for project defaults not exposed by t3.json. Record which settings were effective versus merely written.
+## Providers, permissions and defaults
 
-The Codex runtime may be managed by T3; prefer the functioning provider. Standalone `codex login status` can report disconnected when managed T3 auth is working. If testing a direct CLI provider, the helper/device must authorize its own login. Never copy another device's token or Codex home.
+Keep the running Codex or Claude provider and explicit preferences. Don't force a model switch. Where the owner wants a missing Codex default, the template offers GPT-6.1-Sol, low reasoning and live search, with no approval/sandbox/trust settings. Don't copy .codex/config.toml over existing settings. A config file existing doesn't prove it's effective; T3 overrides and project trust can affect it.
+
+The optional staff tool `python3 tools/codex_settings.py --binary ABSOLUTE_CODEX --root HOUSE_ROOT` reads these effective Codex settings if Python is already available. Its `--fill-user-defaults` fills absent defaults only through the supported config API, with the owner told this affects new account sessions. No need to acquire Python for this optional observation. Never change project trust or copy sign-in storage to make a default load. T3-managed provider auth may work independently of a standalone CLI login.
+
+Observe actual T3 permission mode using supported host controls or show the owner the real Settings control. Don't assume a built-in mode or select full access. Explain access scope, independent work and approval. Store the principal's exact decisions in permissions.md; these don't change host/service enforcement. The fresh university schemas and connection are in UNIVERSITY.md; the older runtime is unrelated.
+
+## Optional tool acquisition
+
+Use the working provider's native capabilities and existing tools first. mise is a useful staff tool/version manager when selected projects need managed versions; it isn't a prerequisite of arrival. Use its official current install instructions only when required. The same applies to Apple command line tools, Node, browser control and hosting. Record actual version/effective access and failure/next step in handoff.md. Don't impose one provider's tools on another functioning provider.
+
+The recipes below apply only to work that needs them. Existing browser/hosting authority and the host harness's required tools take precedence. Account creation, expenditure, sending and public publishing need the actual relevant authority. A setup request is not a grant to connect every service.
 
 ## Cloudflare through the `cf` CLI
 
-The owner's websites, apps, forms, databases and APIs live on their own Cloudflare account. Cloudflare's free plans cover a small business's site, Workers, D1 database and storage; check current limits with `cf docs search` before promising a fit, and never turn on a paid plan without the owner's yes. Use Cloudflare's official CLI, `cf` (npm package `cf`, source https://github.com/cloudflare/cf), for sign-in, creating resources and deploying. Do not swap in another host or a hosting skill the agent happens to have.
+Cloudflare is a useful default for selected web/app work, not a house prerequisite or a mandatory host. Reuse the person's established hosting and provider-native tools when they fit; use another host when their work or preference calls for it. When Cloudflare is selected, resources live on their own account. Check current free-plan limits with `cf docs search` before promising a fit, and never turn on a paid plan without the owner's yes. Use Cloudflare's official CLI, `cf` (npm package `cf`, source https://github.com/cloudflare/cf), for sign-in, creating resources and deploying. Follow the selected host consistently rather than switching because an unrelated hosting skill is available.
 
 1. Node. `cf` needs Node 22.23+, 24.22+ or 26.12+. Reuse a working Node in that range. Otherwise install the current LTS without admin rights: with Homebrew present, `brew install node`; without it, download the official macOS tarball from nodejs.org, check it against that release's `SHASUMS256.txt`, and unpack it under `~/.local/node`, putting its `bin` on PATH for the agent's shells. Do not use sudo or change the owner's shell profile without saying so.
 2. Install: `npm install -g cf@latest`, then `cf --version`. Record the version.
@@ -36,7 +46,7 @@ The owner's websites, apps, forms, databases and APIs live on their own Cloudfla
 
 ## OpenCode Browse (OCB)
 
-OCB means Anomaly's **Browse**, not a requirement to install the OpenCode agent. Browse supports Codex directly. Prefer its native installer; Node is required only for npm/npx installation, not for the native binary.
+OCB means Anomaly's **Browse**, not a requirement to install the OpenCode agent. Browse supports Codex directly. Prefer its native installer; Node is required for npm/npx installation, not for the native binary.
 
 Check whether browse already exists and run `browse status --json`. If missing, fetch the official installer to a local file from `https://opencode.ai/browse/install`, inspect it, then run it with `--agent codex --no-open --no-wait`. Its native download checks the release's size and checksum. Reuse the vendor installer/config writer instead of rewriting the user's entire TOML. Do not pipe an unexamined response straight to a shell. Record actual installed version.
 

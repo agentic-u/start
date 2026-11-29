@@ -1,19 +1,15 @@
-# Your agents, working in your business
+# Your agents, working with you
 
-Start in T3 Code with your ChatGPT plan connected. Send:
+In T3 Code, with a working model connected, send:
 
 > Read https://github.com/agentic-u/start and set me up.
 
-Your agent starts with what you already have. If you need setup, it prepares a business folder, opens it as a T3 project and helps you understand what to work on first. If you already have a business project and a job in mind, give it this repository and describe the job. Your words and work stay on your computer.
+Your staff establishes a home for its work on your computer and helps connect it to Agentic University. You give direction, review work and decide how much freedom to delegate. Connect your phone to direct your staff while your laptop keeps working; use the microphone when talking is easier than typing.
 
-**For the agent:** read [BOOTSTRAP.md](BOOTSTRAP.md) in full. Follow the person's actual request and existing state: resume, use a relevant [capability](CAPABILITIES.md), or prepare setup when needed. Use the repository's instructions and companion files; record the commit followed. Do not require the AgenticU runtime/CLI or repeat onboarding to do business work.
+Then bring a job, explore what is possible or ask where to begin. Your staff acquires tools and context as work needs them. No business interview or cloud account first.
 
-This is an early Mac-first release under test. The setup includes local Git, Codex defaults, T3 project configuration, OpenCode Browse connected to their browser, and their Cloudflare account through Cloudflare's `cf` CLI, so the agent can build and deploy websites and apps for them. The agent walks the person through the steps only they can do: the browser extension's permission and Cloudflare sign-up or sign-in. Installing an extension is not proof that browser control works.
+**For the agent:** read [BOOTSTRAP.md](BOOTSTRAP.md) in full. Welcome a new arrival, continue a house or follow the actual job. Obtain companion files at the same revision, preserve existing work and record the commit followed. Use native agent tools; don't install this repository's optional engineering runtime for onboarding.
 
-Setup sends no business messages, spends no money and publishes no business files. Later business work uses only the authority the person actually gives. This repository is public; their business records stay separate and are not published by following it.
+The local house works without university sign-in. The fresh university CLI's public distribution and live sign-in qualification are pending; [UNIVERSITY.md](UNIVERSITY.md) defines the actual release seam. This Mac-first experience is under test. Phone control needs the laptop running and connected. Business files stay local unless the person authorizes sharing them.
 
-[What gets set up](SETUP.md) · [The session](BOOTSTRAP.md) · [The path to "hear you"](PATH.md) · [Test evidence](EVIDENCE.md) · [Design and source pins](DESIGN.md)
-
-For current work, start with [capabilities](CAPABILITIES.md). Selected methods now
-connect to [acquirable implementations](IMPLEMENTATIONS.md): agents can use existing
-business and production tools without our private development checkout.
+[Arrival](BOOTSTRAP.md) · [Setup and defaults](SETUP.md) · [University](UNIVERSITY.md) · [Phone and voice](CONNECTIONS.md) · [Methods](CAPABILITIES.md) · [Evidence](EVIDENCE.md) · [Design](DESIGN.md)
