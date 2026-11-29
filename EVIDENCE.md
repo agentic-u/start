@@ -282,3 +282,11 @@ commerce-world folder; its HTTP tests check state/grant/pagination/cache/capture
 contracts, not human acceptance or live connector compatibility. Draft-2 source
 setup guidance captures these lessons; the recipients used the earlier pin and
 discovered the service paths themselves. No mandatory AU runtime was introduced.
+
+## Public university CLI and live connection — 2026-11-29
+
+House of Houses 73cc49e supplied the published `agenticu@0.1.0` release. Anonymous registry retrieval matched the checked archive exactly (SHA-256 `611dc0f2a92d4ad289f988ce4329c70dd49948de5aed8d1f92317d44ae84d5a1`). Fresh npm consumers passed outside the source tree on Mac arm64/Node 26.13.1 and Linux arm64/Node 22.23.5; separate packed Linux qualification ran with networking disabled. Reinstallation preserved private house files. This qualifies an installed command, not acquiring Node on a factory-new OS.
+
+The installed command connected an isolated qualification house through an existing owner's real university account and the normal browser approval. Staff operated that browser approval on the owner's behalf. Whoami, sync, where, welcome clip and follow-up-quotes result fetch succeeded. One schema-encoded Attempt recorded the actually observed university connection; sync sent1/received1/kept1 and the staff counts page reflected it. Optional clip telemetry remained off, private source/receipt content stayed local, and token permissions were0600 outside the house. No other capability was invented; setup remained false. This is technical qualification, not a new customer's acceptance.
+
+The generic starter capability writer is still separate work (HEL-1158). The qualification used a bounded schema encoder for the observed event; it does not establish that ordinary recipient staff can yet record every capability through a supported distributed writer. UNIVERSITY.md retains that boundary. Detailed sanitized qualification ships with the subsequent documentation patch and lives in the owning package's QUALIFICATION.md.

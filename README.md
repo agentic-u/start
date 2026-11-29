@@ -10,6 +10,6 @@ Then bring a job, explore what is possible or ask where to begin. Your staff acq
 
 **For the agent:** read [BOOTSTRAP.md](BOOTSTRAP.md) in full. Welcome a new arrival, continue a house or follow the actual job. Obtain companion files at the same revision, preserve existing work and record the commit followed. Use native agent tools; don't install this repository's optional engineering runtime for onboarding.
 
-The local house works without university sign-in. The fresh university CLI's public distribution and live sign-in qualification are pending; [UNIVERSITY.md](UNIVERSITY.md) defines the actual release seam. This Mac-first experience is under test. Phone control needs the laptop running and connected. Business files stay local unless the person authorizes sharing them.
+The local house works without university sign-in. The university CLI is publicly released and its live connection has been qualified; [UNIVERSITY.md](UNIVERSITY.md) owns installation and the remaining capability-recording integration. This Mac-first experience is under test. Phone control needs the laptop running and connected. Business files stay local unless the person authorizes sharing them.
 
 [Arrival](BOOTSTRAP.md) · [Setup and defaults](SETUP.md) · [University](UNIVERSITY.md) · [Updates](UPDATES.md) · [Phone and voice](CONNECTIONS.md) · [Methods](CAPABILITIES.md) · [Evidence](EVIDENCE.md) · [Design](DESIGN.md)
