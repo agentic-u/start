@@ -4,4 +4,3 @@ __pycache__/
 node_modules/
 dist/
 *.tgz
-agent-reference.local.json

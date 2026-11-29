@@ -96,7 +96,3 @@ instead of introducing a universal prejoined finance schema. New tracking cannot
 repair unrecorded history, and a connected source is not a fresh reconciled report.
 The source-specific fitter and interactive/offline result remain with the business;
 reusable acquisition knowledge stays in the profitability capability.
-
-## agent-reference, 2026-11-29
-
-`.agents/skills/agent-reference/SKILL.md` is the stub skill from `agent-reference` 1.0.4 (MIT, github.com/mutewinter/agent-reference), copied unchanged so a staff working in this repository finds the tool without being told. It needs the `agent-reference` CLI on the machine; `agent-reference guide` prints the rest. This repository declares no references yet. Installing the CLI on an owner's machine is not part of setup.
