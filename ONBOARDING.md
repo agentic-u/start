@@ -16,9 +16,9 @@ Record each milestone only from what happened: source filename/observation, time
 
 Encourage a five-minute-plus unpolished account of their business, what occupies them, what's stuck, what keeps recurring, and what they'd attempt if they had more capacity. They needn't cover a questionnaire or organize the story. This is an invitation to expand context, not a duration gate or a prerequisite for a specific job.
 
-Explain **before they start**: T3's mic stops a recording at five minutes. Aim for several shorter messages; finish and send each, then start another. Don't wait for the cap as a submission mechanism. Tell them they can say “more coming” and keep going; until they say they're done, acknowledge briefly and retain the exact parts instead of interrupting with an analysis or new interview. The total ramble can exceed five minutes across messages. A shorter account is still useful. Inspect the installed release if its controls differ.
+Explain **before they start**: T3's mic stops recording at five minutes and transcribes into the draft. Start the mic again to append more to that same message. Keep going in five-minute stretches and send when done; separate sent messages are not required. This follows Ryan's observed clarification on 2026-11-29. A shorter account is still useful. Inspect the installed release if its controls differ. If they choose to send separate parts and say “more coming,” acknowledge briefly and save them without analysis or new questions until they say they're done.
 
-Preserve every part in sources/ before interpretation. When they finish, reflect what you heard, distinguish their statements from your reading, and ask only consequential missing questions. Do not require independent accounts/access to begin understanding.
+Preserve the exact sent message (or each separately sent part) in sources/ before interpretation. When they finish, reflect what you heard, distinguish their statements from your reading, and ask only consequential missing questions. Do not require independent accounts/access to begin understanding.
 
 ## Business and useful work
 

@@ -12,6 +12,8 @@ Filled invitation and established-house templates were rendered with T3's actual
 
 Validation: `mise exec -- pnpm check`, `mise exec -- pnpm test` and `mise exec -- pnpm acceptance:cold-install` passed. The optional native Codex settings API test was skipped because CODEX_TEST_BINARY was not supplied; no effective-settings qualification is inferred. Existing runtime/package tests remain separate from the bounded arrival exercises above.
 
+The same independent recipient then exercised the added local checklist with a two-part fictional ramble. It saved both exact parts, acknowledged “more coming” without analysis, waited for “that's all,” separated owner statements from a constraint hypothesis, kept microphone use owner-reported and duration unmeasured, and did not treat recurring-work discovery as automation or contact authority. It honored a shorter/text preference and delivered a blank supplier-comparison table because quotes were not supplied. The updated house view with its expandable milestones also rendered at 390px without console errors. Ryan subsequently clarified the actual UI: the mic transcribes at the five-minute stop, and starting it again appends to the same draft. Instructions now recommend continuing in that draft and sending when done; separate sent parts remain optional. That UI behavior is Ryan-reported, not newly microphone-tested here. This extends file/conversation/presentation evidence only; it is not a real microphone-duration, phone or live-provider trial.
+
 Older entries below describe their tested revisions; their linear setup sequence and Python journal are historical evidence, not current onboarding instructions.
 
 ## Missing access and one scheduled return, 2026-11-26
