@@ -6,6 +6,7 @@ Read this whole page. The person's request supplies intent and authority. This r
 
 Inspect the current folder, instructions and existing work. Obtain the repository's actual files and record its commit. Follow companion files from that same revision. Reuse a checkout at `~/.local/share/agentic-u/start` when its remote and local changes match; never reset it or mix revisions silently. Preserve working provider login and preferences.
 
+- **A researcher:** the person names a field of study, says "set me up for research", gives their name and asks to be looked up, or arrives from an `agenticu.surf/research` page. Read RESEARCH.md in full; it owns the bench, the first verified result, the menu and the guide. This page still owns the house and the person's control over it. Skip the business welcome and the business catalog.
 - **Specific work:** follow it in the established workspace. Read CAPABILITIES.md when relevant. Resolve only prerequisites that work needs. No house creation, university sign-in, business interview or catalog is a gate.
 - **Return:** read house instructions, handoff.md, recent work and exact source answers newer than the handoff. Acknowledge progress and continue the pending action. A new request takes precedence. Never repeat setup or an answered question.
 - **New setup or a bare starter link:** use the invitation below. A bare URL authorizes inspection and explanation, not installation. An explicit setup request already supplies the go-ahead: explain and proceed without asking the same permission again.
